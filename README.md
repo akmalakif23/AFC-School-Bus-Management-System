@@ -1,16 +1,64 @@
-# afc
+# 🚌 AFC – School Bus Management System
 
-A new Flutter project.
+## 📌 Project Overview
 
-## Getting Started
+AFC is a mobile application developed using Flutter and Dart
+to improve school bus management, student attendance tracking,
+and transportation monitoring.
 
-This project is a starting point for a Flutter application.
+The system allows parents and bus drivers to manage school
+transportation activities through a centralized mobile application.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Key Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Parents
+- User registration and authentication
+- Student registration and management
+- School bus booking
+- Real-time bus location tracking
+- Student attendance monitoring
+- Booking history
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Bus Drivers
+- Driver authentication
+- Student attendance management
+- QR code scanning
+- Live location sharing
+- Student attendance records
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Flutter | Mobile Application Development |
+| Dart | Programming Language |
+| Firebase | Backend Services |
+| Cloud Firestore | Cloud Database |
+| Supabase | Backend Services |
+| Google Maps API | Location Tracking |
+| Geolocator | GPS Location Services |
+| QR Flutter | QR Code Generation |
+| Mobile Scanner | QR Code Scanning |
+
+## 🎯 Project Objectives
+
+- Improve school bus transportation management.
+- Simplify student attendance recording.
+- Provide real-time transportation monitoring.
+- Improve communication between parents and bus drivers.
+- Reduce manual attendance recording.
+
+## 🎓 Project Information
+
+- **Project Type:** Academic Project
+- **Field:** Software Engineering
+- **Institution:** Universiti Kuala Lumpur MIIT
+- **Platform:** Android
+- **Development Environment:** Visual Studio Code
+
+## 👨‍💻 Developer
+
+Muhammad Akmal Akif bin Abdul Rahman
+
+Bachelor of Software Engineering
+Universiti Kuala Lumpur MIIT
